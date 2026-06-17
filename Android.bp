@@ -95,7 +95,7 @@ android_library_import {
 
 android_library_import {
     name: "play-services-cloud-messaging-aar",
-    aars: ["libs/play-services-cloud-messaging-16.0.0.aar"],
+    aars: ["libs/play-services-cloud-messaging-17.2.0.aar"],
     sdk_version: "system_current",
     min_sdk_version: "14",
     apex_available: ["//apex_available:platform", "com.android.devicelock"],
